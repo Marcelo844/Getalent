@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Getalent • Encontrar artistas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="find.css">
+</head>
+<body class="find-body artistas">
+  <header class="find-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img src="assets/logo com nome transparente - horizontal 3.png" alt="Getalent" class="logo" style="width: 140px;">
+      </a>
+      <nav class="find-top-actions">
+        <a class="btn btn-ghost" href="index.html">Home</a>
+        <button class="avatar-btn"><i class="bi bi-person-circle"></i></button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container find-shell">
+    <aside class="filters">
+      <h2>Filtros</h2>
+
+      <div class="filter-group">
+        <h3>Gênero</h3>
+        <label><input type="checkbox"> Rock</label>
+        <label><input type="checkbox"> Sertanejo</label>
+        <label><input type="checkbox"> MPB</label>
+        <label><input type="checkbox"> Bandinha</label>
+      </div>
+
+      <div class="filter-group">
+        <h3>Faixa de preço</h3>
+        <label><input type="checkbox"> R$ 50 – 100/h</label>
+        <label><input type="checkbox"> R$ 100 – 200/h</label>
+        <label><input type="checkbox"> R$ 200 – 300/h</label>
+        <label><input type="checkbox"> R$ 300+/h</label>
+      </div>
+
+      <div class="filter-group">
+        <h3>Distância</h3>
+        <label><input type="checkbox"> 2km</label>
+        <label><input type="checkbox"> 4km</label>
+        <label><input type="checkbox"> 6km</label>
+        <label><input type="checkbox"> 10km</label>
+      </div>
+    </aside>
+
+    <section class="results">
+      <header class="results-header">
+        <div>
+          <h1>Encontrar artistas</h1>
+          <p class="muted">Foram encontrados 6 artistas</p>
+        </div>
+        <span class="pill pill-green">Artistas (6)</span>
+      </header>
+
+      <div class="cards-grid">
+        <!-- Card exemplo (repita à vontade) -->
+        <article class="artist-card">
+          <div class="card-media"></div>
+          <div class="card-body">
+            <h3>Nome do artista</h3>
+            <p class="place"><i class="bi bi-geo-alt"></i> Taquara, Rio Grande do Sul</p>
+            <p class="rating"><i class="bi bi-star-fill"></i> 4.9 <span class="muted">(87)</span></p>
+            <p class="desc">Artista independente apaixonado por arte e inovação.</p>
+            <div class="chips">
+              <span class="chip">Guitarra</span><span class="chip">Baixo</span><span class="chip">Vocal</span>
+            </div>
+            <div class="card-footer">
+              <strong class="price">R$ 200 - 300</strong>
+              <a class="btn chip-btn" href="perfil-artista.html">Ver perfil</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Duplicados rápidos -->
+        <article class="artist-card"><div class="card-media"></div><div class="card-body"><h3>Nome do artista</h3><p class="place"><i class="bi bi-geo-alt"></i> Taquara, Rio Grande do Sul</p><p class="rating"><i class="bi bi-star-fill"></i> 4.8 <span class="muted">(51)</span></p><p class="desc">Artista independente apaixonado por arte e inovação.</p><div class="chips"><span class="chip">Guitarra</span><span class="chip">Baixo</span><span class="chip">Vocal</span></div><div class="card-footer"><strong class="price">R$ 200 - 300</strong><a class="btn chip-btn" href="#">Ver perfil</a></div></div></article>
+        <article class="artist-card"><div class="card-media"></div><div class="card-body"><h3>Nome do artista</h3><p class="place"><i class="bi bi-geo-alt"></i> Taquara, Rio Grande do Sul</p><p class="rating"><i class="bi bi-star-fill"></i> 4.9 <span class="muted">(63)</span></p><p class="desc">Artista independente apaixonado por arte e inovação.</p><div class="chips"><span class="chip">Guitarra</span><span class="chip">Baixo</span><span class="chip">Vocal</span></div><div class="card-footer"><strong class="price">R$ 200 - 300</strong><a class="btn chip-btn" href="#">Ver perfil</a></div></div></article>
+        <article class="artist-card"><div class="card-media"></div><div class="card-body"><h3>Nome do artista</h3><p class="place"><i class="bi bi-geo-alt"></i> Taquara, Rio Grande do Sul</p><p class="rating"><i class="bi bi-star-fill"></i> 4.7 <span class="muted">(29)</span></p><p class="desc">Artista independente apaixonado por arte e inovação.</p><div class="chips"><span class="chip">Guitarra</span><span class="chip">Baixo</span><span class="chip">Vocal</span></div><div class="card-footer"><strong class="price">R$ 200 - 300</strong><a class="btn chip-btn" href="#">Ver perfil</a></div></div></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="auth-footer">
+    <div class="container">© Getalent – Todos os direitos reservados.</div>
+  </footer>
+</body>
+</html>

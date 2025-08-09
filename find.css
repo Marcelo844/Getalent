@@ -1,0 +1,61 @@
+/* usa variáveis do styles.css */
+.find-body { background: #fff; color: var(--charcoal); }
+.find-header { position: sticky; top: 0; background: rgba(255,255,255,.9); border-bottom: 1px solid var(--border); backdrop-filter: blur(6px); }
+.find-top-actions { display:flex; gap:12px; align-items:center; }
+.avatar-btn { background:#fff; border:1px solid var(--border); border-radius:50%; width:38px; height:38px; display:grid; place-items:center; cursor:pointer; }
+
+.find-shell { display:grid; grid-template-columns: 300px 1fr; gap: 28px; padding: 28px 0 40px; }
+.filters { position: sticky; top: 84px; align-self: start; background:#fff; border:1px solid var(--border); border-radius:16px; padding:18px; box-shadow: var(--shadow); }
+.filters h2 { margin:0 0 12px; }
+.filter-group { margin: 14px 0; }
+.filter-group h3 { margin: 0 0 8px; font-size: 1rem; }
+.filter-group label { display:block; margin: 6px 0; font-weight: 400; }
+
+.results-header { display:flex; justify-content: space-between; align-items: center; margin: 8px 0 18px; }
+.results-header h1 { margin:0 0 6px; }
+.muted { color:#777; }
+.pill { background:#eee; border-radius: 999px; padding: 8px 14px; font-weight: 700; border:1px solid var(--border); }
+.pill-green { background: rgba(20,184,166,.12); color: var(--teal); border-color: rgba(20,184,166,.25); }
+
+.cards-grid { display:grid; grid-template-columns: repeat(2, minmax(280px,1fr)); gap: 20px; }
+.artist-card, .venue-card {
+  background:#fff; border:1px solid var(--border); border-radius:16px; box-shadow: var(--shadow); overflow:hidden;
+}
+.card-media {
+  height: 160px;
+  background-color: #f3f3f3; /* fallback */
+  background-size: cover;
+  background-position: center;
+  border-bottom: 1px solid var(--border);
+}
+.card-body { padding:14px 16px 16px; }
+.card-body h3 { margin: 6px 0 4px; }
+.place { margin: 0 0 8px; font-size: .95rem; color:#666; }
+.rating { margin: 0 0 8px; }
+.rating .bi-star-fill { color:#EDBE2B; }
+.dot { margin: 0 6px; color:#aaa; }
+.desc { margin: 0 0 10px; color:#555; }
+.chips { display:flex; gap:8px; flex-wrap: wrap; }
+.chip { background:#eee; border-radius: 999px; padding: 6px 10px; font-size:.9rem; }
+
+.card-footer { display:flex; justify-content: space-between; align-items:center; margin-top:12px; }
+.price { color: var(--brown); }
+.chip-btn { background: #BD8165; color:#fff; border-radius: 999px; padding: 8px 16px; }
+
+@media (max-width: 1020px) {
+  .find-shell { grid-template-columns: 1fr; }
+  .filters { position: static; }
+  .cards-grid { grid-template-columns: 1fr; }
+}
+
+.locais .card-media {
+  background-image: url('assets/o-que-e-pubs.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.artistas .card-media {
+  background-image: url('assets/artista.jpg');
+  background-size: cover;
+  background-position: center;
+}

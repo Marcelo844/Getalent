@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Getalent • Log-in</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body class="auth">
+  <main class="auth-shell">
+    <!-- Coluna esquerda -->
+    <section class="auth-left">
+      <div class="auth-left-inner">
+        <h1 class="auth-title">Log-in</h1>
+
+        <div class="role-tabs" id="login-tabs">
+          <button class="role-tab" data-role="artista">Artista</button>
+          <button class="role-tab" data-role="contratante">Contratante</button>
+        </div>
+
+        <form class="auth-form" id="login-form" onsubmit="return false;">
+          <label class="field">
+            <input type="email" placeholder="Digite seu e-mail" required>
+          </label>
+          <label class="field">
+            <input type="password" placeholder="Digite sua senha" required>
+          </label>
+          <button class="btn btn-cta" id="login-submit">Entrar</button>
+        </form>
+
+        <p class="auth-muted">
+          Não tem conta?
+          <a class="auth-link" href="cadastro.html">Criar conta</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Coluna direita -->
+    <section class="auth-right">
+      <div class="brand-block">
+        <img src="assets/logo com nome transparente - horizontal 3.png" alt="Getalent" class="brand-img">
+        <p class="slogan">Onde a música se encontra e a criatividade acontece!</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="auth.js"></script>
+  <script>
+    // inicia pela role passada na URL (?role=artista|contratante)
+    initAuthScreen({ page: 'login' });
+  </script>
+</body>
+</html>

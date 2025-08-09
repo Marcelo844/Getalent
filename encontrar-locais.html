@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Getalent • Encontrar Locais</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="find.css">
+</head>
+<body class="find-body locais">
+  <header class="find-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img src="assets/logo com nome transparente - horizontal 3.png" alt="Getalent" class="logo" style="width: 140px;">
+      </a>
+      <nav class="find-top-actions">
+        <a class="btn btn-ghost" href="index.html">Home</a>
+        <button class="avatar-btn"><i class="bi bi-person-circle"></i></button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container find-shell">
+    <aside class="filters">
+      <h2>Filtros</h2>
+
+      <div class="filter-group">
+        <h3>Tipo de local</h3>
+        <label><input type="checkbox"> Bar/Pub</label>
+        <label><input type="checkbox"> Restaurante</label>
+        <label><input type="checkbox"> Centro de Eventos</label>
+      </div>
+
+      <div class="filter-group">
+        <h3>Faixa de preço</h3>
+        <label><input type="checkbox"> R$</label>
+        <label><input type="checkbox"> R$$</label>
+        <label><input type="checkbox"> R$$$</label>
+      </div>
+
+      <div class="filter-group">
+        <h3>Distância</h3>
+        <label><input type="checkbox"> 2km</label>
+        <label><input type="checkbox"> 4km</label>
+        <label><input type="checkbox"> 6km</label>
+      </div>
+    </aside>
+
+    <section class="results">
+      <header class="results-header">
+        <div>
+          <h1>Encontrar Locais</h1>
+          <p class="muted">Foram encontrados 6 locais</p>
+        </div>
+        <span class="pill">Locais (6)</span>
+      </header>
+
+      <div class="cards-grid">
+        <article class="venue-card">
+        <div class="card-media"></div>
+          <div class="card-body">
+            <h3>Nome do estabelecimento</h3>
+            <p class="place"><i class="bi bi-geo-alt"></i> Taquara, Rio Grande do Sul</p>
+            <p class="rating">
+              <i class="bi bi-star-fill"></i> 4.9
+              <span class="muted">(81)</span>
+              <span class="dot">•</span>
+              <i class="bi bi-people"></i> 100 – 150 pessoas
+            </p>
+            <p class="desc">Um dos bares mais populares de Taquara, Rio Grande do Sul. Buscamos artistas que tocam de tudo</p>
+            <div class="card-footer">
+              <a class="btn chip-btn" href="perfil-local.html">Ver local</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- repetições -->
+        <article class="venue-card"><div class="card-media"></div><div class="card-body"><h3>Nome do estabelecimento</h3><p class="place"><i class="bi bi-geo-alt"></i> Taquara, Rio Grande do Sul</p><p class="rating"><i class="bi bi-star-fill"></i> 4.8 <span class="muted">(55)</span> <span class="dot">•</span> <i class="bi bi-people"></i> 80 – 120 pessoas</p><p class="desc">Um dos bares mais populares de Taquara, Rio Grande do Sul. Buscamos artistas que tocam de tudo</p><div class="card-footer"><a class="btn chip-btn" href="#">Ver local</a></div></div></article>
+        <article class="venue-card"><div class="card-media"></div><div class="card-body"><h3>Nome do estabelecimento</h3><p class="place"><i class="bi bi-geo-alt"></i> Taquara, Rio Grande do Sul</p><p class="rating"><i class="bi bi-star-fill"></i> 4.7 <span class="muted">(39)</span> <span class="dot">•</span> <i class="bi bi-people"></i> 100 – 150 pessoas</p><p class="desc">Um dos bares mais populares de Taquara, Rio Grande do Sul. Buscamos artistas que tocam de tudo</p><div class="card-footer"><a class="btn chip-btn" href="#">Ver local</a></div></div></article>
+        <article class="venue-card"><div class="card-media"></div><div class="card-body"><h3>Nome do estabelecimento</h3><p class="place"><i class="bi bi-geo-alt"></i> Taquara, Rio Grande do Sul</p><p class="rating"><i class="bi bi-star-fill"></i> 4.9 <span class="muted">(72)</span> <span class="dot">•</span> <i class="bi bi-people"></i> 150 – 200 pessoas</p><p class="desc">Um dos bares mais populares de Taquara, Rio Grande do Sul. Buscamos artistas que tocam de tudo</p><div class="card-footer"><a class="btn chip-btn" href="#">Ver local</a></div></div></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="auth-footer">
+    <div class="container">© Getalent – Todos os direitos reservados.</div>
+  </footer>
+</body>
+</html>
